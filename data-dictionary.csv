@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Active-high reset; fictional practice value (1 asserts reset)
+enable,0,Enable; one-bit Boolean
+input_a,0,Input a; one-bit Boolean
+input_b,0,Input b; one-bit Boolean
+expected_output,0,Expected output; one-bit Boolean
